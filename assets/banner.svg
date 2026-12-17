@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Hasviel Security Audit Skill">
+  <title>Hasviel Security Audit Skill</title>
+  <desc>Audit secrets, auth, headers and config — fix with evidence.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B2F26"/>
+      <stop offset="0.55" stop-color="#0E3D30"><animate attributeName="stop-color" values="#0E3D30;#14503E;#0E3D30" dur="7s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#081F19"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C6A15B"/><stop offset="0.5" stop-color="#E8CF9A"/><stop offset="1" stop-color="#C6A15B"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.4 0;0.4 0;-0.4 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C6A15B" stop-opacity="0"/><stop offset="0.5" stop-color="#C6A15B" stop-opacity="0.28"/><stop offset="1" stop-color="#C6A15B" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .kicker{font-family:Inter,system-ui,sans-serif;font-size:19px;letter-spacing:4px;fill:#C6A15B;font-weight:700}
+      .title{font-family:Inter,system-ui,sans-serif;font-size:50px;fill:#F7F1E3;font-weight:800}
+      .tag{font-family:Inter,system-ui,sans-serif;font-size:24px;fill:#E7DFCC}
+      .small{font-family:Inter,system-ui,sans-serif;font-size:17px;fill:#B9CFC2}
+      .fade{opacity:0;animation:fade 1.1s ease forwards}.d1{animation-delay:.15s}.d2{animation-delay:.4s}.d3{animation-delay:.7s}
+      @keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+      .float{animation:float 5s ease-in-out infinite alternate}.float2{animation:float 7s ease-in-out infinite alternate-reverse}
+      @keyframes float{from{transform:translateY(0)}to{transform:translateY(-16px)}}
+    </style>
+  </defs>
+  <rect width="1200" height="400" fill="url(#bg)"/>
+  <circle cx="1050" cy="40" r="190" fill="#C6A15B" opacity="0.08"/>
+  <circle cx="1120" cy="360" r="150" fill="#F7F1E3" opacity="0.05"/>
+  <g fill="#C6A15B">
+    <ellipse class="float" cx="880" cy="82" rx="13" ry="7" opacity="0.75" transform="rotate(-28 880 82)"/>
+    <ellipse class="float2" cx="1015" cy="120" rx="10" ry="5" opacity="0.55" transform="rotate(24 1015 120)"/>
+    <ellipse class="float" cx="850" cy="310" rx="11" ry="6" opacity="0.5" transform="rotate(-18 850 310)"/>
+    <circle class="float2" cx="1090" cy="260" r="5" opacity="0.8"/>
+    <circle class="float" cx="760" cy="66" r="4" opacity="0.7"/>
+    <circle class="float2" cx="690" cy="335" r="4" opacity="0.6"/>
+  </g>
+  <rect x="-260" y="0" width="260" height="400" fill="url(#scan)"><animate attributeName="x" values="-260;1200" dur="5.5s" repeatCount="indefinite"/></rect>
+  <g transform="translate(1005,205)" class="float">
+    <path d="M0,-72 L58,-48 V8 C58,48 34,72 0,88 C-34,72 -58,48 -58,8 V-48 Z" fill="none" stroke="#C6A15B" stroke-width="5"/>
+    <path d="M-24,2 L-6,20 L28,-20" fill="none" stroke="#F7F1E3" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g class="fade d1"><text x="64" y="104" class="kicker">HASVIEL STUDIO · AGENT SKILL</text></g>
+  <g class="fade d2"><text x="62" y="172" class="title">Hasviel Security Audit Skill</text></g>
+  <rect x="64" y="196" width="150" height="5" rx="2.5" fill="url(#gold)"/>
+  <g class="fade d3"><text x="64" y="248" class="tag">Audit secrets, auth, headers &amp; config — fix with evidence.</text></g>
+  <g class="fade d3"><text x="64" y="322" class="small">hasvielstudio.site  ·  Free: 2 scans lifetime  ·  11 engines  ·  19 areas</text></g>
+</svg>
